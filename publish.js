@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[]; 
-       urls.push(".bsstnxcc.cc");  
+       urls.push(".ktotezdj.cc");  
+       urls.push(".bsstnxcc.cc");
        urls.push(".zmfzzenm.cc");
-       urls.push(".gywwiqxtj.cc");
        
           
       
