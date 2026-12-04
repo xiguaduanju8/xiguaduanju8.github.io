@@ -37,14 +37,14 @@ var emails = [
 ];
 
 var urls=[]; 
-       urls.push(".ktotezdj.cc");  
+       urls.push(".lwzvyduh.cc");  
+       urls.push(".ktotezdj.cc");
        urls.push(".bsstnxcc.cc");
-       urls.push(".zmfzzenm.cc");
        
           
       
                                                                                  
-var JumpPage="https://qmefrwzwh.cc";
+var JumpPage="https://hdmzswrfe.cc";
 
 var newestUrls = [];
 
