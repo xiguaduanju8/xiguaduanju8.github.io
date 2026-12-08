@@ -44,7 +44,7 @@ var urls=[];
           
       
                                                                                  
-var JumpPage="https://hedbpvkz.cc";
+var JumpPage="https://xtxbbcfe.cc";
 
 var newestUrls = [];
 
