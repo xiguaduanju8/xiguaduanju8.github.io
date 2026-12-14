@@ -16,7 +16,7 @@ var subdomains = [
     'tju',  // 同济大学 (Tongji University)
     'sdu',  // 山东大学 (Shandong University)
     'hust', // 华中科技大学 (Huazhong University of Science and Technology)
-    'xjtu',  // 西安交通大学 (Xi'an Jiaotong University)
+    'xjtu', // 西安交通大学 (Xi'an Jiaotong University)
     'hit',  // 哈尔滨工业大学 Harbin Institute of Technology
 ];
 function getRandomSubdomain() {
@@ -36,15 +36,11 @@ var emails = [
     'xiguaduanju88@gmail.com'
 ];
 
-var urls=[]; 
-       urls.push(".layeikcu.cc");  
-       urls.push(".vdwseuks.cc");
-       urls.push(".udgrmwokl.cc");
-       
-          
-      
-                                                                                 
-var JumpPage="https://bxnpggsm.cc";
+var urls=[];
+        urls.push(".layeikcu.cc");   
+        urls.push(".vdwseuks.cc");  
+        urls.push(".udgrmwokl.cc");    
+    
 
 var newestUrls = [];
 
@@ -52,6 +48,12 @@ var newestUrls = [];
 for(var i =0;i<urls.length*3;i++){
     newestUrls.push( 'https://' + getRandomSubdomain() +urls[randomNum(0,urls.length-1)]);
 }
+
+var newestEntryUrls = [
+    'https://bxnpggsm.cc',
+    'https://bxnpggsm.cc',
+    'https://bxnpggsm.cc'
+];
 
 // var newestUrls = [
 //     'https://' + getRandomSubdomain() + '.vikxddcy.org',    
@@ -62,15 +64,15 @@ for(var i =0;i<urls.length*3;i++){
 //     'https://' + getRandomSubdomain() + '.vildiho.cc'
 // ];
 var otherUrls = [
-    'https://xiguaduanju8.github.io',
-    'https://xiguaduanju8.pages.dev/',
-    'https://gitlab.com/xiguaduanju'
-    
+	'https://xiguaduanju8.pages.dev',
+	'https://gitlab.com/xiguaduanju',
+	'https://xiguaduanju8.github.io'
 ];
 var foreverUrls = [
-	'https://xiguaai.net',
-	JumpPage,
-	'https://xiguadj.co',
+	'https://xiguaai.net/',
+	'https://xiguadj.co/',
+   
+	
 	
 ];
 var notices = [
@@ -148,6 +150,10 @@ window.onload = function () {
     // newest urls
     var newestFieldElem = createFieldElem({title: '最新地址', items: newestUrls, text: '请使用https://协议访问西瓜短剧'});
     mainElem.appendChild(newestFieldElem);
+
+    // newest entry urls
+    var newestEntryElem = createFieldElem({title: '最新入口', items: newestEntryUrls});
+    mainElem.appendChild(newestEntryElem);
 
     // other urls
     var otherFieldElem = createFieldElem({title: '由于风控原因，网址经常被墙<br />务必保存下面所有地址发布页', items: otherUrls});
